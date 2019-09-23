@@ -1,5 +1,5 @@
 
-# in Turkish
+## NAYN.Summarizer (Turkish)
 
 Haberler içeriklerine bağlı olarak birkaç cümle olabildiği gibi onlarca paragraf da olabilmekte. Haberin detayının tamamını okumak istemeyen insanlar için özetini paragraf veya maddeler halinde oluşturabilecek bir uygulamadır. 
 
