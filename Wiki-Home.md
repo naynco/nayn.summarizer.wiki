@@ -1,3 +1,6 @@
+
+# in Turkish
+
 Haberler içeriklerine bağlı olarak birkaç cümle olabildiği gibi onlarca paragraf da olabilmekte. Haberin detayının tamamını okumak istemeyen insanlar için özetini paragraf veya maddeler halinde oluşturabilecek bir uygulamadır. 
 
 Örnek olarak Dünya Halleri'nin detay sayfasında [[*](https://www.dunyahalleri.com/ed-sheeranin-turnesi-u2nun-rekorunu-kiracak/)] bu yapı görülebilmektedir.
